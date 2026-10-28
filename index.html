@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Anushka — First-year college student exploring programming and technology. Personal futuristic portfolio and learning journey.">
+  <meta name="author" content="Anushka">
+  <title>Anushka // Exploring Tech</title>
+
+  <!-- Google Fonts: Space Grotesk (Headings), Syne (Hero Display), Inter (Body), JetBrains Mono (Technical/OS labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- =========================================================================
+       1. AMBIENT BACKGROUND & PARTICLES
+       ========================================================================= -->
+  <canvas id="bg-canvas"></canvas>
+  <div class="ambient-glow ambient-glow-1"></div>
+  <div class="ambient-glow ambient-glow-2"></div>
+  <div class="ambient-glow ambient-glow-3"></div>
+
+  <!-- Custom Cyber Cursor (Desktop) -->
+  <div class="custom-cursor-dot"></div>
+  <div class="custom-cursor-ring"></div>
+
+  <!-- =========================================================================
+       2. NAVIGATION BAR
+       ========================================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <!-- Brand Logo with Glowing Purple Indicator -->
+      <a href="#home" class="brand" aria-label="Anushka Homepage">
+        <span class="brand-dot"></span>
+        <span>ANUSHKA</span>
+        <span class="brand-meta">OS_v1.0</span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#journey" class="nav-link">My Journey</a></li>
+          <li><a href="#skills" class="nav-link">Things I'm Learning</a></li>
+          <li><a href="#explore" class="nav-link">Things I Want to Explore</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Nav Actions: Terminal Quick Launcher -->
+      <div class="nav-actions">
+        <button class="btn-terminal-trigger open-terminal-btn" aria-label="Open Futuristic Terminal Easter Egg">
+          <span>&gt;_</span>
+          <span>TERMINAL</span>
+        </button>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button class="mobile-toggle" aria-label="Toggle Mobile Navigation Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Overlay -->
+  <div class="mobile-menu-overlay" aria-hidden="true">
+    <ul class="mobile-menu-links">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#journey" class="nav-link">My Journey</a></li>
+      <li><a href="#skills" class="nav-link">Things I'm Learning</a></li>
+      <li><a href="#explore" class="nav-link">Things I Want to Explore</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <button class="btn-terminal-trigger open-terminal-btn">
+      <span>&gt;_</span>
+      <span>LAUNCH TERMINAL</span>
+    </button>
+  </div>
+
+  <main>
+    <!-- =======================================================================
+         3. HERO SECTION
+         ======================================================================= -->
+    <section class="section hero-section" id="home">
+      <div class="container hero-grid">
+        <!-- Hero Introduction Content -->
+        <div class="hero-content reveal">
+          <div class="hero-badge-wrap">
+            <span class="hero-label">FIRST-YEAR STUDENT // EXPLORING TECH</span>
+            <div class="status-indicator">
+              <span class="status-dot"></span>
+              <span>CURRENTLY LEARNING</span>
+            </div>
+          </div>
+
+          <h1 class="hero-title">
+            Hey, I am <span class="hero-name">Anushka</span>
+          </h1>
+
+          <p class="hero-quote">
+            "Currently figuring out how to turn coffee, curiosity, and code into something cool."
+          </p>
+
+          <p class="hero-desc">
+            I'm a first-year student exploring programming and technology. I'm learning the basics, experimenting with new ideas, and slowly figuring out what I want to build.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#about" class="btn btn-primary">
+              <span>[ GET TO KNOW ME ]</span>
+            </a>
+            <a href="#explore" class="btn btn-outline">
+              <span>[ WHAT I'M EXPLORING ]</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Visual: Futuristic Student Identity Pass & Campus Dock -->
+        <div class="hero-visual reveal delay-1">
+          <div class="cyber-window-wrapper">
+            <div class="cyber-window-backdrop"></div>
+            <div class="student-pass-card">
+              <!-- Pass Header -->
+              <div class="pass-header">
+                <div class="pass-chip-wrap">
+                  <div class="pass-chip"></div>
+                  <span class="pass-id-label">STUDENT_PASS // 2026-29</span>
+                </div>
+                <div class="pass-status-pill">
+                  <span class="status-dot"></span>
+                  <span>FRESHMAN</span>
+                </div>
+              </div>
+
+              <!-- Pass Body: Avatar + Personal Details -->
+              <div class="pass-body">
+                <div class="pass-avatar-box">
+                  <!-- Styled Cyber Monogram with 35mm lens badge (can be replaced with your photo: <img src="your-photo.jpg">) -->
+                  <span class="avatar-symbol">A</span>
+                  <span class="avatar-lens-tag">35mm</span>
+                </div>
+
+                <div class="pass-credentials">
+                  <div class="pass-field">
+                    <span class="pass-field-label">NAME</span>
+                    <span class="pass-field-value name-title">Anushka</span>
+                  </div>
+                  <div class="pass-field">
+                    <span class="pass-field-label">IDENTITY</span>
+                    <span class="pass-field-value">First-Year College Student</span>
+                  </div>
+                  <div class="pass-field">
+                    <span class="pass-field-label">STATION</span>
+                    <span class="pass-field-value highlight-cyan">Campus Lab &amp; Dorm Desk</span>
+                  </div>
+                  <div class="pass-field">
+                    <span class="pass-field-label">EXPLORING</span>
+                    <span class="pass-field-value highlight-purple">Code • Design • Video</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Pass Live Activity Widget: Music & Campus Vibe -->
+              <div class="pass-live-widget">
+                <div class="live-track-info">
+                  <div class="audio-equalizer" aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </div>
+                  <div class="track-details">
+                    <span class="track-title">Lofi Study Beats</span>
+                    <span class="track-sub">Coding &amp; chill playlist</span>
+                  </div>
+                </div>
+                <div class="pass-fuel-tag">
+                  <span>☕</span>
+                  <span>Coffee &amp; Curiosity</span>
+                </div>
+              </div>
+
+              <!-- Pass Footer Barcode & Verification -->
+              <div class="pass-footer">
+                <div class="pass-barcode">
+                  <span>||| | ||||| || |||| ||||| | |||</span>
+                </div>
+                <div class="pass-verified">
+                  <span class="verified-dot"></span>
+                  <span>ANUSHKA.ID // VERIFIED</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         4. ABOUT ME SECTION
+         ======================================================================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-label">01 // THE HUMAN BEHIND THE SCREEN</div>
+          <h2 class="section-title">Okay, so who am I?</h2>
+        </div>
+
+        <div class="about-grid">
+          <!-- Informal, Personal Introduction -->
+          <div class="about-intro-text reveal delay-1">
+            <p>
+              Hey! I'm Anushka, a first-year college student who's just starting to explore the world of technology.
+            </p>
+            <p>
+              I'm still learning the basics, making mistakes, debugging things that probably shouldn't be broken, and discovering how much there is to learn.
+            </p>
+            <p>
+              I don't have everything figured out yet, and that's kind of the point. I want to experiment, build things, improve my skills, and see where this journey takes me.
+            </p>
+          </div>
+
+          <!-- 3 Trait Cards -->
+          <div class="about-cards-col">
+            <!-- Card 1 -->
+            <div class="glass-card reveal delay-1">
+              <div class="about-card-meta">
+                <span class="card-num">CARD // 01</span>
+                <span class="card-flag">MINDSET</span>
+              </div>
+              <h3 class="about-card-title">Curious by Default</h3>
+              <p class="about-card-desc">
+                "I like exploring new ideas and figuring out how things work."
+              </p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="glass-card reveal delay-2">
+              <div class="about-card-meta">
+                <span class="card-num">CARD // 02</span>
+                <span class="card-flag">STATUS</span>
+              </div>
+              <h3 class="about-card-title">Beginner Mode: ON</h3>
+              <p class="about-card-desc">
+                "I'm building my foundations one concept and one mistake at a time."
+              </p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="glass-card reveal delay-3">
+              <div class="about-card-meta">
+                <span class="card-num">CARD // 03</span>
+                <span class="card-flag">VISION</span>
+              </div>
+              <h3 class="about-card-title">Big Ideas, Small Steps</h3>
+              <p class="about-card-desc">
+                "I want to turn what I learn into projects I can actually show people."
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         5. MY LEARNING JOURNEY (TIMELINE)
+         ======================================================================= -->
+    <section class="section" id="journey">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-label">02 // ORIGIN STORY</div>
+          <h2 class="section-title">Every expert was once a beginner.</h2>
+          <p class="section-subtitle">
+            A visual roadmap of my path through technology — documenting each stage from day one.
+          </p>
+        </div>
+
+        <div class="timeline-container">
+          <!-- Animated Connecting Line -->
+          <div class="timeline-line"></div>
+
+          <!-- STAGE 01 -->
+          <div class="timeline-item reveal delay-1">
+            <div class="timeline-content">
+              <div class="glass-card">
+                <span class="timeline-tag">STAGE 01 — THE BEGINNING</span>
+                <h3 class="timeline-title">Starting the Adventure</h3>
+                <p class="timeline-desc">
+                  "I'm starting to explore programming and understand how code works."
+                </p>
+              </div>
+            </div>
+            <div class="timeline-node" title="Stage 01 Marker"></div>
+            <div class="timeline-empty"></div>
+          </div>
+
+          <!-- STAGE 02 -->
+          <div class="timeline-item reveal delay-2">
+            <div class="timeline-empty"></div>
+            <div class="timeline-node" title="Stage 02 Marker"></div>
+            <div class="timeline-content">
+              <div class="glass-card">
+                <span class="timeline-tag">STAGE 02 — LEARNING THE BASICS</span>
+                <h3 class="timeline-title">Core Building Blocks</h3>
+                <p class="timeline-desc">
+                  "I'm practicing variables, conditions, loops, functions, and basic problem-solving."
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- STAGE 03 -->
+          <div class="timeline-item reveal delay-3">
+            <div class="timeline-content">
+              <div class="glass-card">
+                <span class="timeline-tag">STAGE 03 — EXPERIMENTATION</span>
+                <h3 class="timeline-title">Testing & Tinker Time</h3>
+                <p class="timeline-desc">
+                  "I'm working through small coding exercises and exploring what I can make."
+                </p>
+              </div>
+            </div>
+            <div class="timeline-node" title="Stage 03 Marker"></div>
+            <div class="timeline-empty"></div>
+          </div>
+
+          <!-- STAGE 04 -->
+          <div class="timeline-item reveal delay-4">
+            <div class="timeline-empty"></div>
+            <div class="timeline-node" title="Stage 04 Marker"></div>
+            <div class="timeline-content">
+              <div class="glass-card">
+                <span class="timeline-tag">STAGE 04 — WHAT'S NEXT?</span>
+                <h3 class="timeline-title">The Horizon Ahead</h3>
+                <p class="timeline-desc">
+                  "I want to build my first proper project, learn more about development, and discover which areas of tech interest me most."
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         6. THINGS I'M LEARNING (SKILL TREE)
+         ======================================================================= -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-label">03 // SKILL TREE</div>
+          <h2 class="section-title">Currently downloading knowledge...</h2>
+          <p class="section-subtitle">
+            A character-style skill tree representing what I'm actively tackling, what's queued next, and what remains locked for future exploration.
+          </p>
+        </div>
+
+        <div class="skilltree-wrapper">
+          <!-- Category Grid -->
+          <div class="skilltree-categories">
+            
+            <!-- Category 1: PROGRAMMING -->
+            <div class="skill-category-card reveal delay-1">
+              <div class="skill-cat-header">
+                <h3 class="skill-cat-title">PROGRAMMING</h3>
+                <span class="skill-cat-icon">MOD_01</span>
+              </div>
+              <div class="skill-nodes-list">
+                <div class="skill-node">
+                  <div class="node-info">
+                    <span class="node-name">Python Fundamentals</span>
+                  </div>
+                  <span class="skill-badge badge-learning">LEARNING</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Category 2: CORE CONCEPTS -->
+            <div class="skill-category-card reveal delay-2">
+              <div class="skill-cat-header">
+                <h3 class="skill-cat-title">CORE CONCEPTS</h3>
+                <span class="skill-cat-icon">MOD_02</span>
+              </div>
+              <div class="skill-nodes-list">
+                <div class="skill-node">
+                  <div class="node-info">
+                    <span class="node-name">Variables & Data Types</span>
+                  </div>
+                  <span class="skill-badge badge-learning">LEARNING</span>
+                </div>
+                <div class="skill-node">
+                  <div class="node-info">
+                    <span class="node-name">Conditional Statements</span>
+                  </div>
+                  <span class="skill-badge badge-learning">LEARNING</span>
+                </div>
+                <div class="skill-node">
+                  <div class="node-info">
+                    <span class="node-name">Loops & Iteration</span>
+                  </div>
+                  <span class="skill-badge badge-learning">LEARNING</span>
+                </div>
+                <div class="skill-node">
+                  <div class="node-info">
+                    <span class="node-name">Functions</span>
+                  </div>
+                  <span class="skill-badge badge-learning">LEARNING</span>
+                </div>
+                <div class="skill-node">
+                  <div class="node-info">
+                    <span class="node-name">Basic Problem-Solving</span>
+                  </div>
+                  <span class="skill-badge badge-learning">LEARNING</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Category 3: TOOLS -->
+            <div class="skill-category-card reveal delay-3">
+              <div class="skill-cat-header">
+                <h3 class="skill-cat-title">TOOLS</h3>
+                <span class="skill-cat-icon">MOD_03</span>
+              </div>
+              <div class="skill-nodes-list">
+                <div class="skill-node">
+                  <div class="node-info">
+                    <span class="node-name">VS Code</span>
+                  </div>
+                  <span class="skill-badge badge-learning">LEARNING</span>
+                </div>
+                <div class="skill-node">
+                  <div class="node-info">
+                    <span class="node-name">Git & GitHub</span>
+                  </div>
+                  <span class="skill-badge badge-exploring">EXPLORING NEXT</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Category 4: WEB DEVELOPMENT -->
+            <div class="skill-category-card reveal delay-4">
+              <div class="skill-cat-header">
+                <h3 class="skill-cat-title">WEB DEVELOPMENT</h3>
+                <span class="skill-cat-icon">MOD_04</span>
+              </div>
+              <div class="skill-nodes-list">
+                <div class="skill-node">
+                  <div class="node-info">
+                    <span class="node-name">HTML & CSS</span>
+                  </div>
+                  <span class="skill-badge badge-learning">LEARNING</span>
+                </div>
+                <div class="skill-node">
+                  <div class="node-info">
+                    <span class="node-name">JavaScript</span>
+                  </div>
+                  <span class="skill-badge badge-exploring">EXPLORING NEXT</span>
+                </div>
+                <div class="skill-node locked">
+                  <div class="node-info">
+                    <span class="node-name">Data Structures & APIs</span>
+                  </div>
+                  <span class="skill-badge badge-locked">LOCKED</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Skill Tree Status Legend -->
+          <div class="skilltree-legend reveal">
+            <div class="legend-item">
+              <span class="skill-badge badge-learning">LEARNING</span>
+              <span>Actively studying & practicing</span>
+            </div>
+            <div class="legend-item">
+              <span class="skill-badge badge-exploring">EXPLORING NEXT</span>
+              <span>Queue position: Next in line</span>
+            </div>
+            <div class="legend-item">
+              <span class="skill-badge badge-locked">NOT STARTED</span>
+              <span>Locked for future semesters</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         7. THINGS I WANT TO EXPLORE (HOBBIES & CREATIVE PURSUITS)
+         ======================================================================= -->
+    <section class="section" id="explore">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-label">04 // EXPLORATIONS & HOBBIES</div>
+          <h2 class="section-title">Things I Want to Explore</h2>
+          <p class="section-subtitle">
+            I believe in exploring widely, capturing life as it happens, and building creative skills one day at a time. Here are the hobbies, crafts, and technologies I'm diving into.
+          </p>
+        </div>
+
+        <!-- Friendly Explorer Note -->
+        <div class="explore-notice reveal">
+          <span class="explore-notice-icon">✨</span>
+          <span>"Curious by default — capturing life, exploring creative crafts, and learning new tools along the way."</span>
+        </div>
+
+        <div class="explore-grid">
+          <!-- CARD 1: CAPTURING & DOCUMENTING LIFE -->
+          <article class="explore-card reveal delay-1">
+            <div>
+              <div class="explore-header">
+                <div class="explore-icon-wrap">📷</div>
+                <div class="explore-badges-stack">
+                  <span class="explore-badge-status badge-active-capture">ACTIVELY CAPTURING</span>
+                  <span class="explore-category-tag">LIFESTYLE & MEMORIES</span>
+                </div>
+              </div>
+
+              <h3 class="explore-card-title">Capturing & Documenting Life</h3>
+              <p class="explore-card-desc">
+                Freezing everyday college memories, aesthetic campus frames, and compiling mini-vlogs to look back on.
+              </p>
+
+              <!-- Transparent Breakdown -->
+              <div class="explore-breakdown">
+                <div class="explore-field">
+                  <span class="explore-field-label">What drives me:</span>
+                  <p class="explore-field-text">There is magic in ordinary moments — a golden hour on campus, quiet cafe sessions, and archiving memories that tell an authentic story.</p>
+                </div>
+                <div class="explore-field">
+                  <span class="explore-field-label">Developing along the way:</span>
+                  <p class="explore-field-text">Photo composition, aesthetic framing, daily micro-vlogs, and digital scrapbook archives.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="explore-footer">
+              <span class="explore-tagline">Life In Frames</span>
+              <span>Memory Archives &rarr;</span>
+            </div>
+          </article>
+
+          <!-- CARD 2: GRAPHIC DESIGNING & VISUAL AESTHETICS -->
+          <article class="explore-card reveal delay-2">
+            <div>
+              <div class="explore-header">
+                <div class="explore-icon-wrap">🎨</div>
+                <div class="explore-badges-stack">
+                  <span class="explore-badge-status badge-learning-design">LEARNING & PRACTICING</span>
+                  <span class="explore-category-tag">CREATIVE CRAFT</span>
+                </div>
+              </div>
+
+              <h3 class="explore-card-title">Graphic Designing & Aesthetics</h3>
+              <p class="explore-card-desc">
+                Exploring typography, minimalist poster design, color palettes, and digital layout balance.
+              </p>
+
+              <!-- Transparent Breakdown -->
+              <div class="explore-breakdown">
+                <div class="explore-field">
+                  <span class="explore-field-label">What drives me:</span>
+                  <p class="explore-field-text">Visuals communicate emotions instantly. I love experimenting with futuristic layouts, clean palettes, and typography that commands attention.</p>
+                </div>
+                <div class="explore-field">
+                  <span class="explore-field-label">Developing along the way:</span>
+                  <p class="explore-field-text">Figma workflows, type pairing hierarchy, digital poster artwork, and UI styling.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="explore-footer">
+              <span class="explore-tagline">Visual Identity</span>
+              <span>Design Lab &rarr;</span>
+            </div>
+          </article>
+
+          <!-- CARD 3: VIDEO EDITING & MOTION -->
+          <article class="explore-card reveal delay-3">
+            <div>
+              <div class="explore-header">
+                <div class="explore-icon-wrap">🎬</div>
+                <div class="explore-badges-stack">
+                  <span class="explore-badge-status badge-skill-dev">DEVELOPING SKILLS</span>
+                  <span class="explore-category-tag">MEDIA & MOTION</span>
+                </div>
+              </div>
+
+              <h3 class="explore-card-title">Video Editing & Storytelling</h3>
+              <p class="explore-card-desc">
+                Slicing clips, tuning rhythm to music beats, color grading, and crafting engaging stories in motion.
+              </p>
+
+              <!-- Transparent Breakdown -->
+              <div class="explore-breakdown">
+                <div class="explore-field">
+                  <span class="explore-field-label">What drives me:</span>
+                  <p class="explore-field-text">The magic happens in the edit — transforming raw, chaotic footage into a captivating narrative with flow, rhythm, and mood.</p>
+                </div>
+                <div class="explore-field">
+                  <span class="explore-field-label">Developing along the way:</span>
+                  <p class="explore-field-text">Timeline pacing, sound design transitions, color grading, and cinematic reels.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="explore-footer">
+              <span class="explore-tagline">Cuts & Pacing</span>
+              <span>Motion Studio &rarr;</span>
+            </div>
+          </article>
+
+          <!-- CARD 4: CREATIVE CODING & INTERACTIVE WEB -->
+          <article class="explore-card reveal delay-1">
+            <div>
+              <div class="explore-header">
+                <div class="explore-icon-wrap">💻</div>
+                <div class="explore-badges-stack">
+                  <span class="explore-badge-status badge-learning-design">BEGINNER LAB</span>
+                  <span class="explore-category-tag">CODE & ART</span>
+                </div>
+              </div>
+
+              <h3 class="explore-card-title">Creative Coding & Interactive Web</h3>
+              <p class="explore-card-desc">
+                Merging design intuition with code to turn blank browser screens into responsive, interactive digital worlds.
+              </p>
+
+              <!-- Transparent Breakdown -->
+              <div class="explore-breakdown">
+                <div class="explore-field">
+                  <span class="explore-field-label">What drives me:</span>
+                  <p class="explore-field-text">Writing lines of code and immediately watching them transform into living, breathing web experiences anyone can explore.</p>
+                </div>
+                <div class="explore-field">
+                  <span class="explore-field-label">Developing along the way:</span>
+                  <p class="explore-field-text">CSS grid/flexbox mastery, interactive canvas graphics, and personal web experiments.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="explore-footer">
+              <span class="explore-tagline">Code As Canvas</span>
+              <span>Web Lab &rarr;</span>
+            </div>
+          </article>
+
+          <!-- CARD 5: EXPLORING EVERYTHING BY DEFAULT -->
+          <article class="explore-card reveal delay-2">
+            <div>
+              <div class="explore-header">
+                <div class="explore-icon-wrap">🧭</div>
+                <div class="explore-badges-stack">
+                  <span class="explore-badge-status badge-always-active">ALWAYS ACTIVE</span>
+                  <span class="explore-category-tag">MINDSET</span>
+                </div>
+              </div>
+
+              <h3 class="explore-card-title">Exploring Things by Default</h3>
+              <p class="explore-card-desc">
+                Visiting cozy coffee shops, testing out new software tools, deep-diving into podcasts, and saying yes to new adventures.
+              </p>
+
+              <!-- Transparent Breakdown -->
+              <div class="explore-breakdown">
+                <div class="explore-field">
+                  <span class="explore-field-label">What drives me:</span>
+                  <p class="explore-field-text">Curiosity makes college an adventure. You never know which unexpected hobby will spark your next creative leap.</p>
+                </div>
+                <div class="explore-field">
+                  <span class="explore-field-label">Developing along the way:</span>
+                  <p class="explore-field-text">Staying curious, learning in public, and experimenting fearlessly as a beginner.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="explore-footer">
+              <span class="explore-tagline">Infinite Curiosity</span>
+              <span>Open Radar &rarr;</span>
+            </div>
+          </article>
+
+          <!-- CARD 6: AI & MODERN CREATIVE TECH -->
+          <article class="explore-card reveal delay-3">
+            <div>
+              <div class="explore-header">
+                <div class="explore-icon-wrap">🤖</div>
+                <div class="explore-badges-stack">
+                  <span class="explore-badge-status badge-curious-horizon">CURIOUS ABOUT</span>
+                  <span class="explore-category-tag">FUTURE HORIZONS</span>
+                </div>
+              </div>
+
+              <h3 class="explore-card-title">AI & Modern Creative Tech</h3>
+              <p class="explore-card-desc">
+                Exploring how artificial intelligence, generative visual tools, and modern web tech are expanding creative expression.
+              </p>
+
+              <!-- Transparent Breakdown -->
+              <div class="explore-breakdown">
+                <div class="explore-field">
+                  <span class="explore-field-label">What drives me:</span>
+                  <p class="explore-field-text">Understanding the next wave of creative technology so I can use it thoughtfully to amplify human creativity.</p>
+                </div>
+                <div class="explore-field">
+                  <span class="explore-field-label">Developing along the way:</span>
+                  <p class="explore-field-text">Generative workflows, AI-assisted coding, and learning algorithmic fundamentals.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="explore-footer">
+              <span class="explore-tagline">Next Horizons</span>
+              <span>Future Lab &rarr;</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         9. CURRENT STATUS WIDGET (ANUSHKA.OS PANEL)
+         ======================================================================= -->
+    <section class="status-panel-section">
+      <div class="container">
+        <div class="status-panel reveal">
+          <div class="status-col">
+            <span class="status-col-label">SYSTEM</span>
+            <span class="status-col-val highlight">ANUSHKA.OS</span>
+          </div>
+
+          <div class="status-col">
+            <span class="status-col-label">MODE</span>
+            <span class="status-col-val">STUDENT</span>
+          </div>
+
+          <div class="status-col">
+            <span class="status-col-label">EXPERIENCE</span>
+            <span class="status-col-val cyan">BEGINNER</span>
+          </div>
+
+          <div class="status-col">
+            <span class="status-col-label">MISSION</span>
+            <span class="status-col-val">LEARN AND BUILD</span>
+          </div>
+
+          <div class="status-col">
+            <span class="status-col-label">STATUS</span>
+            <span class="status-col-val highlight">
+              <span class="status-dot"></span>
+              ONLINE
+            </span>
+          </div>
+
+          <div class="status-col">
+            <span class="status-col-label">SESSION UPTIME</span>
+            <span class="status-col-val" id="sessionUptime">00:00:00</span>
+          </div>
+
+          <!-- Playful Developer Arc Progress Message (No fake percentages) -->
+          <div class="status-arc-loader">
+            <div class="status-arc-msg">
+              <span>&gt;</span>
+              <span>Loading the developer arc...</span>
+            </div>
+            <div class="status-progress-track">
+              <div class="status-progress-bar"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         10. CONTACT SECTION (END OF TRANSMISSION)
+         ======================================================================= -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-wrapper reveal">
+          <div class="section-label">05 // END OF TRANSMISSION</div>
+          <h2 class="section-title">Let's connect.</h2>
+          <p class="contact-text">
+            "I'm just getting started, but I'm always happy to connect with other students, curious people, and anyone who enjoys learning new things."
+          </p>
+
+          <!-- Contact Buttons & Links (Easily customizable by Anushka) -->
+          <div class="contact-links">
+            <!-- Edit your email address below -->
+            <a href="mailto:anushka@example.com?subject=Hello%20Anushka!%20%F0%9F%91%8B" class="btn btn-primary" id="sayHelloBtn">
+              <span>[ SAY HELLO ]</span>
+            </a>
+
+            <!-- Quick copy email button -->
+            <button class="btn btn-outline" id="copyEmailBtn" data-email="anushka@example.com" title="Copy email address to clipboard">
+              <span>Copy Email</span>
+            </button>
+
+            <!-- Edit your GitHub link below -->
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact-link-pill">
+              <span>GitHub</span>
+              <span>&nearr;</span>
+            </a>
+
+            <!-- Edit your LinkedIn link below -->
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-link-pill">
+              <span>LinkedIn</span>
+              <span>&nearr;</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================================
+       11. FOOTER
+       ========================================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="brand-dot"></span>
+        <span>ANUSHKA.OS</span>
+      </div>
+
+      <div class="footer-quote">
+        "Made while figuring things out. Updated as I grow."
+      </div>
+
+      <div class="footer-copy">
+        &copy; <span id="currentYear">2026</span> Anushka • Built with HTML & CSS
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       12. FLOATING CONTROLS
+       ========================================================================= -->
+  <!-- Floating Terminal Launcher -->
+  <button class="floating-term-launcher open-terminal-btn" aria-label="Open Interactive Terminal Shell">
+    <span class="term-icon-dot"></span>
+    <span>&gt;_ OS TERMINAL</span>
+  </button>
+
+  <!-- Back to Top Button -->
+  <button class="btn-back-to-top" aria-label="Scroll back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- =========================================================================
+       13. TERMINAL EASTER EGG MODAL
+       ========================================================================= -->
+  <div class="terminal-modal-backdrop" aria-hidden="true" role="dialog" aria-label="ANUSHKA.OS Interactive Shell">
+    <div class="terminal-window">
+      <!-- Titlebar -->
+      <div class="terminal-titlebar">
+        <div class="terminal-actions">
+          <button class="term-btn close" title="Close Terminal"></button>
+          <button class="term-btn min" title="Minimize"></button>
+          <button class="term-btn max" title="Maximize"></button>
+        </div>
+        <div class="terminal-header-title">anushka@os: ~ (bash)</div>
+        <div style="width: 40px;"></div>
+      </div>
+
+      <!-- Terminal Body -->
+      <div class="terminal-body">
+        <div class="terminal-output" id="terminal-output">
+          <div class="term-line cyan">ANUSHKA.OS Shell [Version 1.0.0]</div>
+          <div class="term-line muted">Welcome! Type &lsquo;<span class="cyan">help</span>&rsquo; to view available commands, or press [Esc] to exit.</div>
+          <div class="term-line">&nbsp;</div>
+        </div>
+
+        <div class="terminal-input-row">
+          <span class="term-prompt">visitor@anushka:~$</span>
+          <input type="text" id="terminal-input" class="term-input" autocomplete="off" spellcheck="false" placeholder="type a command...">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
+
