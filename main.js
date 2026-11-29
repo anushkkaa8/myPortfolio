@@ -439,6 +439,7 @@ document.addEventListener('DOMContentLoaded', () => {
         appendTerminalLine('  <span class="purple">about</span>      - Who is Anushka?');
         appendTerminalLine('  <span class="purple">journey</span>    - Jump to origin story & learning milestones');
         appendTerminalLine('  <span class="purple">skills</span>     - View the video-game skill tree');
+        appendTerminalLine('  <span class="purple">projects</span>   - View 10 S&AI open-source engineering tasks & PRs');
         appendTerminalLine('  <span class="purple">explore</span>    - Hobbies, creative pursuits, video editing & life archives');
         appendTerminalLine('  <span class="purple">status</span>     - Print current ANUSHKA.OS diagnostic status');
         appendTerminalLine('  <span class="purple">contact</span>    - Transmission channels & links');
@@ -482,12 +483,32 @@ document.addEventListener('DOMContentLoaded', () => {
         }, 800);
         break;
 
+      case 'projects':
+      case 'sai':
+        appendTerminalLine('S&AI Open-Source Engineering Projects:', 'cyan');
+        appendTerminalLine('  10 Production-Grade Tasks in 30-Days-Of-JavaScript (S-AI-Projects):', 'purple');
+        appendTerminalLine('  ✓ Task 01 [R54-T031]: Day 28 Local Chart Dashboard (PR #65)');
+        appendTerminalLine('  ✓ Task 02 [R54-T032]: Day 19 Closure Isolation (PR #63)');
+        appendTerminalLine('  ✓ Task 03 [R54-T033]: Day 29 Search & Sort Composition (PR #64)');
+        appendTerminalLine('  ✓ Task 04 [R54-T034]: Day 14 Exception Boundary (PR #61)');
+        appendTerminalLine('  ✓ Task 05 [R54-T035]: Day 23 Event Lifecycle (PR #66)');
+        appendTerminalLine('  ✓ Task 06 [R54-T036]: Day 07 Function Defaults (PR #60)');
+        appendTerminalLine('  ✓ Task 07 [R54-T037]: Day 06 Iteration Summary (PR #59)');
+        appendTerminalLine('  ✓ Task 08 [R54-T038]: Day 04 Score Classification (PR #58)');
+        appendTerminalLine('  ✓ Task 09 [R54-T039]: Day 30 Capstone State Restoration (PR #67)');
+        appendTerminalLine('  ✓ Task 10 [R54-T040]: Day 13 Diagnostic Separation (PR #62)');
+        appendTerminalLine('Navigating to Projects section...', 'muted');
+        setTimeout(() => {
+          closeTerminal();
+          document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' });
+        }, 800);
+        break;
+
       case 'explore':
       case 'hobbies':
       case 'creative':
       case 'editing':
       case 'design':
-      case 'projects':
       case 'quests':
         appendTerminalLine('Opening Anushka\'s Creative Explorations & Hobbies...', 'cyan');
         appendTerminalLine('  ✨ Capturing & Documenting Life (Photo & Mini-vlogs)');
@@ -600,7 +621,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (copyEmailBtn) {
     copyEmailBtn.addEventListener('click', (e) => {
       e.preventDefault();
-      const email = copyEmailBtn.getAttribute('data-email') || 'anushka@example.com';
+      const email = copyEmailBtn.getAttribute('data-email') || 'awwnushkaa@gmail.com';
       navigator.clipboard.writeText(email).then(() => {
         const originalText = copyEmailBtn.innerHTML;
         copyEmailBtn.innerHTML = '<span>Copied to Clipboard! ✓</span>';

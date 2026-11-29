@@ -49,6 +49,7 @@
           <li><a href="#journey" class="nav-link">My Journey</a></li>
           <li><a href="#skills" class="nav-link">Things I'm Learning</a></li>
           <li><a href="#explore" class="nav-link">Things I Want to Explore</a></li>
+          <li><a href="#projects" class="nav-link">S&AI Projects</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
         </ul>
       </nav>
@@ -78,6 +79,7 @@
       <li><a href="#journey" class="nav-link">My Journey</a></li>
       <li><a href="#skills" class="nav-link">Things I'm Learning</a></li>
       <li><a href="#explore" class="nav-link">Things I Want to Explore</a></li>
+      <li><a href="#projects" class="nav-link">S&AI Projects</a></li>
       <li><a href="#contact" class="nav-link">Contact</a></li>
     </ul>
     <button class="btn-terminal-trigger open-terminal-btn">
@@ -729,6 +731,735 @@
     </section>
 
     <!-- =======================================================================
+         8. S&AI OPEN-SOURCE CONTRIBUTIONS (10 PRODUCTION TASKS)
+         ======================================================================= -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-label">05 // OPEN-SOURCE CONTRIBUTIONS</div>
+          <h2 class="section-title">S&AI Open-Source Project</h2>
+          <p class="section-subtitle">
+            10 production-grade engineering tasks implemented, defensively architected, and fully tested across <code>30-Days-Of-JavaScript</code> under the <code>S-AI-Projects</code> GitHub organization.
+          </p>
+        </div>
+
+        <!-- Academic & Contribution Summary Banner -->
+        <div class="projects-summary-banner reveal">
+          <div class="projects-summary-meta">
+            <div class="projects-meta-item">
+              <span class="projects-meta-label">CONTRIBUTOR</span>
+              <span class="projects-meta-val">Anushka Jaiswal (E26B07F0688)</span>
+            </div>
+            <div class="projects-meta-item">
+              <span class="projects-meta-label">ORGANIZATION</span>
+              <span class="projects-meta-val">S-AI-Projects</span>
+            </div>
+            <div class="projects-meta-item">
+              <span class="projects-meta-label">TARGET REPO</span>
+              <span class="projects-meta-val">30-Days-Of-JavaScript</span>
+            </div>
+            <div class="projects-meta-item">
+              <span class="projects-meta-label">TASKS COMPLETED</span>
+              <span class="projects-meta-val highlight" style="color: var(--accent-emerald);">10 / 10 (100% Verified)</span>
+            </div>
+          </div>
+          <a href="https://github.com/anushkkaa8/myPortfolio/blob/main/PORTFOLIO.md" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <span>[ VIEW FULL REPORT (PORTFOLIO.MD) ]</span>
+          </a>
+        </div>
+
+        <!-- 10 Individual Task Project Cards Grid -->
+        <div class="projects-grid">
+
+          <!-- TASK 1 -->
+          <article class="project-card reveal delay-1">
+            <div>
+              <div class="project-card-header">
+                <span class="project-num-badge">TASK 01 // R54-T031</span>
+                <div class="project-badges">
+                  <span class="project-badge-tag">Day 28: Leaderboard</span>
+                  <span class="project-badge-success">5/5 Tests Passed</span>
+                </div>
+              </div>
+
+              <h3 class="project-card-title">Local Chart Dashboard & DOM Reconciliation</h3>
+              <p class="project-card-desc">
+                Eliminated destructive <code>innerHTML</code> wipes during chart dataset transitions, preserving DOM node identity, active input focus, and accessible zero-data feedback.
+              </p>
+
+              <div class="project-details">
+                <div class="project-field">
+                  <span class="project-field-label">What was wrong:</span>
+                  <p class="project-field-text">Switching chart datasets wiped the container with <code>innerHTML = ''</code>, destroying active focus trees and triggering massive layout reflows, or duplicated rows without removal. Empty datasets rendered a blank screen.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Why it mattered:</span>
+                  <p class="project-field-text">Destructive DOM wiping breaks accessibility screen readers, causes layout thrashing, and leads to heap churn. Blank states confuse users who cannot distinguish empty data from a system freeze.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Changes Made:</span>
+                  <p class="project-field-text">Engineered in-place DOM reconciliation algorithm updating text and attributes while preserving node identity across transitions (A &rarr; B &rarr; A), with an accessible <code>#no-data-message</code> container.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Verification:</span>
+                  <p class="project-field-text">Verified via 5/5 Playwright browser tests asserting node preservation and zero console errors.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card-actions">
+              <a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/pull/65" target="_blank" rel="noopener noreferrer" class="btn-project-link">
+                <span>PR #65 &nearr;</span>
+              </a>
+              <a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/issues/31" target="_blank" rel="noopener noreferrer" class="btn-project-link secondary">
+                <span>Issue #31 &nearr;</span>
+              </a>
+              <a href="https://github.com/anushkkaa8/30-Days-Of-JavaScript/tree/student/e26b07f0688/R54-T031" target="_blank" rel="noopener noreferrer" class="btn-project-link secondary">
+                <span>Branch &nearr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- TASK 2 -->
+          <article class="project-card reveal delay-2">
+            <div>
+              <div class="project-card-header">
+                <span class="project-num-badge">TASK 02 // R54-T032</span>
+                <div class="project-badges">
+                  <span class="project-badge-tag">Day 19: Closures</span>
+                  <span class="project-badge-success">6/6 Tests Passed</span>
+                </div>
+              </div>
+
+              <h3 class="project-card-title">Lexical Closure Isolation & Input Validation</h3>
+              <p class="project-card-desc">
+                Encapsulated counter state in an inaccessible lexical scope and enforced strict input boundary checks preventing NaN poisoning and cross-instance mutation.
+              </p>
+
+              <div class="project-details">
+                <div class="project-field">
+                  <span class="project-field-label">What was wrong:</span>
+                  <p class="project-field-text">Variables were declared in outer/global scope causing counter instances to mutate each other's state. Missing step input validation allowed null, empty strings, and negative values to silently produce <code>NaN</code>.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Why it mattered:</span>
+                  <p class="project-field-text">State leakage across instances creates critical concurrency bugs in component architectures. Unchecked boundary inputs silently poison numeric pipelines without throwing explicit exceptions.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Changes Made:</span>
+                  <p class="project-field-text">Enclosed state in private lexical scope within <code>createCounter()</code>. Enforced boundary validations throwing descriptive <code>TypeError</code> / <code>RangeError</code> while keeping state intact, with dynamic error banner clearing.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Verification:</span>
+                  <p class="project-field-text">Verified via 6/6 Playwright tests confirming complete instance isolation and invalid input rejection.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card-actions">
+              <a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/pull/63" target="_blank" rel="noopener noreferrer" class="btn-project-link">
+                <span>PR #63 &nearr;</span>
+              </a>
+              <a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/issues/32" target="_blank" rel="noopener noreferrer" class="btn-project-link secondary">
+                <span>Issue #32 &nearr;</span>
+              </a>
+              <a href="https://github.com/anushkkaa8/30-Days-Of-JavaScript/tree/student/e26b07f0688/R54-T032" target="_blank" rel="noopener noreferrer" class="btn-project-link secondary">
+                <span>Branch &nearr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- TASK 3 -->
+          <article class="project-card reveal delay-3">
+            <div>
+              <div class="project-card-header">
+                <span class="project-num-badge">TASK 03 // R54-T033</span>
+                <div class="project-badges">
+                  <span class="project-badge-tag">Day 29: Animations</span>
+                  <span class="project-badge-success">5/5 Tests Passed</span>
+                </div>
+              </div>
+
+              <h3 class="project-card-title">Search & Sort Composition with Numeric Comparator</h3>
+              <p class="project-card-desc">
+                Composed non-destructive search filtering with an explicit numeric comparator <code>(a - b)</code>, preventing lexicographical sort errors (placing "10" before "2").
+              </p>
+
+              <div class="project-details">
+                <div class="project-field">
+                  <span class="project-field-label">What was wrong:</span>
+                  <p class="project-field-text">Default JavaScript <code>Array.prototype.sort()</code> converts items to strings, ordering numbers lexicographically ("10" before "2"). Search filtering destructively mutated arrays and failed on case differences.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Why it mattered:</span>
+                  <p class="project-field-text">Lexicographical score sorting in leaderboards completely ruins user trust. Destructive in-place array mutation permanently loses items when a user types and clears search queries.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Changes Made:</span>
+                  <p class="project-field-text">Composed case-insensitive query filtering with an explicit numeric comparator <code>(a.score - b.score)</code>; verified UI output against an independent reference oracle across ascending and descending modes.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Verification:</span>
+                  <p class="project-field-text">Verified via 5/5 Playwright browser tests asserting strict numeric ranking (2 strictly before 10) and oracle equivalence.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card-actions">
+              <a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/pull/64" target="_blank" rel="noopener noreferrer" class="btn-project-link">
+                <span>PR #64 &nearr;</span>
+              </a>
+              <a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/issues/33" target="_blank" rel="noopener noreferrer" class="btn-project-link secondary">
+                <span>Issue #33 &nearr;</span>
+              </a>
+              <a href="https://github.com/anushkkaa8/30-Days-Of-JavaScript/tree/student/e26b07f0688/R54-T033" target="_blank" rel="noopener noreferrer" class="btn-project-link secondary">
+                <span>Branch &nearr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- TASK 4 -->
+          <article class="project-card reveal delay-1">
+            <div>
+              <div class="project-card-header">
+                <span class="project-num-badge">TASK 04 // R54-T034</span>
+                <div class="project-badges">
+                  <span class="project-badge-tag">Day 14: Error Handling</span>
+                  <span class="project-badge-success">8/8 Tests Passed</span>
+                </div>
+              </div>
+
+              <h3 class="project-card-title">Exception Boundary Wrapper & State Rollback</h3>
+              <p class="project-card-desc">
+                Architected a transaction boundary wrapper guaranteeing atomic state rollback on error, structured diagnostics, and complete invariant guarantees.
+              </p>
+
+              <div class="project-details">
+                <div class="project-field">
+                  <span class="project-field-label">What was wrong:</span>
+                  <p class="project-field-text">Mid-batch runtime exceptions halted execution abruptly, leaving state half-mutated with no rollback or transactional integrity.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Why it mattered:</span>
+                  <p class="project-field-text">In enterprise applications and data stores, partial mutations leave systems in corrupted, inconsistent states requiring manual intervention.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Changes Made:</span>
+                  <p class="project-field-text">Engineered a transactional execution wrapper that captures initial state snapshots, rolls back mutations on exception, and provides structured diagnostic errors.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Verification:</span>
+                  <p class="project-field-text">Verified via 8/8 <code>node:test</code> assertions covering atomic commits, rollbacks, and invariant checks.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card-actions">
+              <a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/pull/61" target="_blank" rel="noopener noreferrer" class="btn-project-link">
+                <span>PR #61 &nearr;</span>
+              </a>
+              <a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/issues/34" target="_blank" rel="noopener noreferrer" class="btn-project-link secondary">
+                <span>Issue #34 &nearr;</span>
+              </a>
+              <a href="https://github.com/anushkkaa8/30-Days-Of-JavaScript/tree/student/e26b07f0688/R54-T034" target="_blank" rel="noopener noreferrer" class="btn-project-link secondary">
+                <span>Branch &nearr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- TASK 5 -->
+          <article class="project-card reveal delay-2">
+            <div>
+              <div class="project-card-header">
+                <span class="project-num-badge">TASK 05 // R54-T035</span>
+                <div class="project-badges">
+                  <span class="project-badge-tag">Day 23: Event Listeners</span>
+                  <span class="project-badge-success">6/6 Tests Passed</span>
+                </div>
+              </div>
+
+              <h3 class="project-card-title">Deterministic Event Lifecycle & Teardown</h3>
+              <p class="project-card-desc">
+                Introduced structured event unbind/teardown mechanics and named handlers preventing memory leaks, duplicate clicks, and zombie callbacks.
+              </p>
+
+              <div class="project-details">
+                <div class="project-field">
+                  <span class="project-field-label">What was wrong:</span>
+                  <p class="project-field-text">Anonymous event listeners attached without cleanup caused listener memory leaks, duplicate firings on repeated interactions, and zombie callbacks after DOM removal.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Why it mattered:</span>
+                  <p class="project-field-text">Event listener leaks cause browser memory bloat, high CPU utilization, and unpredictable ghost UI side effects in single-page applications.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Changes Made:</span>
+                  <p class="project-field-text">Implemented structured event lifecycle management with named callback handlers, explicit unbind/teardown mechanics, and lifecycle hooks.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Verification:</span>
+                  <p class="project-field-text">Verified via 6/6 Playwright browser tests asserting deterministic cleanup across attachment and detachment cycles.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card-actions">
+              <a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/pull/66" target="_blank" rel="noopener noreferrer" class="btn-project-link">
+                <span>PR #66 &nearr;</span>
+              </a>
+              <a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/issues/35" target="_blank" rel="noopener noreferrer" class="btn-project-link secondary">
+                <span>Issue #35 &nearr;</span>
+              </a>
+              <a href="https://github.com/anushkkaa8/30-Days-Of-JavaScript/tree/student/e26b07f0688/R54-T035" target="_blank" rel="noopener noreferrer" class="btn-project-link secondary">
+                <span>Branch &nearr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- TASK 6 -->
+          <article class="project-card reveal delay-3">
+            <div>
+              <div class="project-card-header">
+                <span class="project-num-badge">TASK 06 // R54-T036</span>
+                <div class="project-badges">
+                  <span class="project-badge-tag">Day 07: Functions</span>
+                  <span class="project-badge-success">13/13 Tests Passed</span>
+                </div>
+              </div>
+
+              <h3 class="project-card-title">Function Defaults, Arity & Falsy Preservation</h3>
+              <p class="project-card-desc">
+                Implemented ES6 default parameters and boundary guards distinguishing undefined from legitimate falsy arguments (0, false, empty strings).
+              </p>
+
+              <div class="project-details">
+                <div class="project-field">
+                  <span class="project-field-label">What was wrong:</span>
+                  <p class="project-field-text">Missing parameter fallbacks yielded <code>undefined</code> arithmetic (<code>NaN</code>); truthiness checks mistakenly replaced legitimate falsy inputs (<code>0</code>, <code>false</code>, <code>""</code>) with default values.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Why it mattered:</span>
+                  <p class="project-field-text">Arithmetic with <code>NaN</code> silently contaminates calculation pipelines; treating <code>0</code> or <code>false</code> as missing breaks legitimate boolean and numeric operations.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Changes Made:</span>
+                  <p class="project-field-text">Implemented ES6 default parameters alongside explicit boundary guards distinguishing <code>undefined</code> from valid falsy arguments.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Verification:</span>
+                  <p class="project-field-text">Verified via 13/13 <code>node:test</code> assertions covering boundary values and falsy types.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card-actions">
+              <a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/pull/60" target="_blank" rel="noopener noreferrer" class="btn-project-link">
+                <span>PR #60 &nearr;</span>
+              </a>
+              <a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/issues/36" target="_blank" rel="noopener noreferrer" class="btn-project-link secondary">
+                <span>Issue #36 &nearr;</span>
+              </a>
+              <a href="https://github.com/anushkkaa8/30-Days-Of-JavaScript/tree/student/e26b07f0688/R54-T036" target="_blank" rel="noopener noreferrer" class="btn-project-link secondary">
+                <span>Branch &nearr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- TASK 7 -->
+          <article class="project-card reveal delay-1">
+            <div>
+              <div class="project-card-header">
+                <span class="project-num-badge">TASK 07 // R54-T037</span>
+                <div class="project-badges">
+                  <span class="project-badge-tag">Day 06: Loops</span>
+                  <span class="project-badge-success">5/5 Tests Passed</span>
+                </div>
+              </div>
+
+              <h3 class="project-card-title">Iteration Summary, Guardrails & Bounds</h3>
+              <p class="project-card-desc">
+                Added strict iteration bounds, cycle detection safeguards, and defensive reduction algorithms preventing UI thread freeze.
+              </p>
+
+              <div class="project-details">
+                <div class="project-field">
+                  <span class="project-field-label">What was wrong:</span>
+                  <p class="project-field-text">Unbounded loop utilities risked infinite execution on cyclic or malformed input collections and produced inaccurate reduction sums.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Why it mattered:</span>
+                  <p class="project-field-text">Infinite loops freeze the browser UI thread (triggering browser crashes) and deadlock Node.js event loops.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Changes Made:</span>
+                  <p class="project-field-text">Integrated strict loop bounds, collection validation, cycle detection safeguards, and defensive reduction algorithms.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Verification:</span>
+                  <p class="project-field-text">Verified via 5/5 <code>node:test</code> assertions verifying loop termination guarantees and bounds.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card-actions">
+              <a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/pull/59" target="_blank" rel="noopener noreferrer" class="btn-project-link">
+                <span>PR #59 &nearr;</span>
+              </a>
+              <a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/issues/37" target="_blank" rel="noopener noreferrer" class="btn-project-link secondary">
+                <span>Issue #37 &nearr;</span>
+              </a>
+              <a href="https://github.com/anushkkaa8/30-Days-Of-JavaScript/tree/student/e26b07f0688/R54-T037" target="_blank" rel="noopener noreferrer" class="btn-project-link secondary">
+                <span>Branch &nearr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- TASK 8 -->
+          <article class="project-card reveal delay-2">
+            <div>
+              <div class="project-card-header">
+                <span class="project-num-badge">TASK 08 // R54-T038</span>
+                <div class="project-badges">
+                  <span class="project-badge-tag">Day 04: Conditionals</span>
+                  <span class="project-badge-success">15/15 Tests Passed</span>
+                </div>
+              </div>
+
+              <h3 class="project-card-title">Score Classification Ladder & Boundary Logic</h3>
+              <p class="project-card-desc">
+                Re-engineered score classification ladder using mutually exclusive threshold intervals and upfront domain validation.
+              </p>
+
+              <div class="project-details">
+                <div class="project-field">
+                  <span class="project-field-label">What was wrong:</span>
+                  <p class="project-field-text">Flawed conditional ordering caused edge scores (80, 90, 100, negative values, and non-numeric strings) to fall into incorrect grading buckets or fail ungracefully.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Why it mattered:</span>
+                  <p class="project-field-text">Conditional ordering bugs produce silent misclassifications in grading rubrics, medical triage thresholds, and access control levels.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Changes Made:</span>
+                  <p class="project-field-text">Re-engineered score classification ladder using mutually exclusive threshold intervals and upfront domain validation.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Verification:</span>
+                  <p class="project-field-text">Verified via 15/15 <code>node:test</code> assertions covering all grade boundaries and edge inputs.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card-actions">
+              <a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/pull/58" target="_blank" rel="noopener noreferrer" class="btn-project-link">
+                <span>PR #58 &nearr;</span>
+              </a>
+              <a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/issues/38" target="_blank" rel="noopener noreferrer" class="btn-project-link secondary">
+                <span>Issue #38 &nearr;</span>
+              </a>
+              <a href="https://github.com/anushkkaa8/30-Days-Of-JavaScript/tree/student/e26b07f0688/R54-T038" target="_blank" rel="noopener noreferrer" class="btn-project-link secondary">
+                <span>Branch &nearr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- TASK 9 -->
+          <article class="project-card reveal delay-3">
+            <div>
+              <div class="project-card-header">
+                <span class="project-num-badge">TASK 09 // R54-T039</span>
+                <div class="project-badges">
+                  <span class="project-badge-tag">Day 30: Capstone</span>
+                  <span class="project-badge-success">4/4 Tests Passed</span>
+                </div>
+              </div>
+
+              <h3 class="project-card-title">Capstone State Restoration & Schema Validation</h3>
+              <p class="project-card-desc">
+                Engineered persistent state synchronization across page reloads with defensive schema validation for search queries, tags, and sort orders.
+              </p>
+
+              <div class="project-details">
+                <div class="project-field">
+                  <span class="project-field-label">What was wrong:</span>
+                  <p class="project-field-text">Page reloads or navigation completely obliterated user selections, filters, and applied tags due to missing persistent state synchronization.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Why it mattered:</span>
+                  <p class="project-field-text">Losing user state on page reload causes severe user frustration and breaks multi-step workflow continuity.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Changes Made:</span>
+                  <p class="project-field-text">Built unified state management layer synchronizing search queries, active tags, and sorting criteria with <code>localStorage</code> and validating restored schemas defensively.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Verification:</span>
+                  <p class="project-field-text">Verified via 4/4 Playwright browser tests asserting state round-trip across full page reloads.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card-actions">
+              <a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/pull/67" target="_blank" rel="noopener noreferrer" class="btn-project-link">
+                <span>PR #67 &nearr;</span>
+              </a>
+              <a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/issues/39" target="_blank" rel="noopener noreferrer" class="btn-project-link secondary">
+                <span>Issue #39 &nearr;</span>
+              </a>
+              <a href="https://github.com/anushkkaa8/30-Days-Of-JavaScript/tree/student/e26b07f0688/R54-T039" target="_blank" rel="noopener noreferrer" class="btn-project-link secondary">
+                <span>Branch &nearr;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- TASK 10 -->
+          <article class="project-card reveal delay-1">
+            <div>
+              <div class="project-card-header">
+                <span class="project-num-badge">TASK 10 // R54-T040</span>
+                <div class="project-badges">
+                  <span class="project-badge-tag">Day 13: Console Methods</span>
+                  <span class="project-badge-success">5/5 Tests Passed</span>
+                </div>
+              </div>
+
+              <h3 class="project-card-title">Diagnostic Channel Separation & Log Filtering</h3>
+              <p class="project-card-desc">
+                Separated logging channels into structured info, warn, error, table, and time streams with configurable verbosity levels and production silencing.
+              </p>
+
+              <div class="project-details">
+                <div class="project-field">
+                  <span class="project-field-label">What was wrong:</span>
+                  <p class="project-field-text">Production logic mixed debug logs directly with application outputs without channel differentiation, severity leveling, or silent suppression switches.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Why it mattered:</span>
+                  <p class="project-field-text">Uncontrolled logging leaks sensitive data to production consoles, clutters developer diagnostics, and degrades runtime performance.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Changes Made:</span>
+                  <p class="project-field-text">Separated logging channels into structured <code>info</code>, <code>warn</code>, <code>error</code>, <code>table</code>, and <code>time</code> streams with configurable verbosity levels and production silencing.</p>
+                </div>
+                <div class="project-field">
+                  <span class="project-field-label">Verification:</span>
+                  <p class="project-field-text">Verified via 5/5 <code>node:test</code> assertions confirming channel isolation and suppression flags.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card-actions">
+              <a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/pull/62" target="_blank" rel="noopener noreferrer" class="btn-project-link">
+                <span>PR #62 &nearr;</span>
+              </a>
+              <a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/issues/40" target="_blank" rel="noopener noreferrer" class="btn-project-link secondary">
+                <span>Issue #40 &nearr;</span>
+              </a>
+              <a href="https://github.com/anushkkaa8/30-Days-Of-JavaScript/tree/student/e26b07f0688/R54-T040" target="_blank" rel="noopener noreferrer" class="btn-project-link secondary">
+                <span>Branch &nearr;</span>
+              </a>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- 6-Section Academic Rubric Showcase Accordion -->
+        <div class="rubric-container reveal">
+          <div class="rubric-header">
+            <div class="section-label">EVALUATION RUBRIC COMPLIANCE</div>
+            <h3 class="rubric-title">Complete 6-Section Technical Portfolio Dossier</h3>
+            <p class="section-subtitle" style="margin-bottom: 0;">
+              All six mandatory rubric sections detailing academic context, complete PR indexes, problem analysis, automated testing suites, architectural insights, and open-source ethics.
+            </p>
+          </div>
+
+          <div class="rubric-accordion">
+
+            <!-- SECTION 1 -->
+            <details class="rubric-item" open>
+              <summary class="rubric-summary">Section 1: Student & Project Overview</summary>
+              <div class="rubric-body">
+                <p><strong>Student:</strong> Anushka Jaiswal (URN: <code>E26B07F0688</code>) | <strong>Email:</strong> <code>awwnushkaa@gmail.com</code></p>
+                <p><strong>Academic Assignment:</strong> System & AI (S&AI) Open-Source Project Contribution Assignment under GitHub organization <code>S-AI-Projects</code>.</p>
+                <p><strong>Target Repository:</strong> <code>S-AI-Projects/30-Days-Of-JavaScript</code> &mdash; focused on transforming educational exercises into defensively architected, production-ready curriculum modules.</p>
+                <p><strong>Toolchain & Runtime:</strong> Node.js v26.13.1 (Darwin ARM64), Playwright v1.65.1 with Chromium Headless Shell v1255, native Node.js test runner (<code>node:test</code>), and POSIX shell automation.</p>
+              </div>
+            </details>
+
+            <!-- SECTION 2 -->
+            <details class="rubric-item">
+              <summary class="rubric-summary">Section 2: Complete Contributions & Pull Requests Index</summary>
+              <div class="rubric-body">
+                <p>All 10 tasks developed on dedicated branches, verified through automated test suites, and submitted as individual Section 4 formatted Pull Requests:</p>
+                <table class="rubric-table">
+                  <thead>
+                    <tr>
+                      <th>Task</th>
+                      <th>Task ID</th>
+                      <th>Topic</th>
+                      <th>Issue</th>
+                      <th>Pull Request</th>
+                      <th>Verification</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Task 1</td>
+                      <td><code>R54-T031</code></td>
+                      <td>Day 28: Leaderboard</td>
+                      <td><a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/issues/31" target="_blank" style="color:var(--accent-secondary);">#31</a></td>
+                      <td><a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/pull/65" target="_blank" style="color:var(--accent-primary-light);">PR #65</a></td>
+                      <td>5/5 Playwright</td>
+                      <td>Submitted</td>
+                    </tr>
+                    <tr>
+                      <td>Task 2</td>
+                      <td><code>R54-T032</code></td>
+                      <td>Day 19: Closures</td>
+                      <td><a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/issues/32" target="_blank" style="color:var(--accent-secondary);">#32</a></td>
+                      <td><a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/pull/63" target="_blank" style="color:var(--accent-primary-light);">PR #63</a></td>
+                      <td>6/6 Playwright</td>
+                      <td>Submitted</td>
+                    </tr>
+                    <tr>
+                      <td>Task 3</td>
+                      <td><code>R54-T033</code></td>
+                      <td>Day 29: Animations</td>
+                      <td><a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/issues/33" target="_blank" style="color:var(--accent-secondary);">#33</a></td>
+                      <td><a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/pull/64" target="_blank" style="color:var(--accent-primary-light);">PR #64</a></td>
+                      <td>5/5 Playwright</td>
+                      <td>Submitted</td>
+                    </tr>
+                    <tr>
+                      <td>Task 4</td>
+                      <td><code>R54-T034</code></td>
+                      <td>Day 14: Error Handling</td>
+                      <td><a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/issues/34" target="_blank" style="color:var(--accent-secondary);">#34</a></td>
+                      <td><a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/pull/61" target="_blank" style="color:var(--accent-primary-light);">PR #61</a></td>
+                      <td>8/8 node:test</td>
+                      <td>Submitted</td>
+                    </tr>
+                    <tr>
+                      <td>Task 5</td>
+                      <td><code>R54-T035</code></td>
+                      <td>Day 23: Event Listeners</td>
+                      <td><a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/issues/35" target="_blank" style="color:var(--accent-secondary);">#35</a></td>
+                      <td><a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/pull/66" target="_blank" style="color:var(--accent-primary-light);">PR #66</a></td>
+                      <td>6/6 Playwright</td>
+                      <td>Submitted</td>
+                    </tr>
+                    <tr>
+                      <td>Task 6</td>
+                      <td><code>R54-T036</code></td>
+                      <td>Day 07: Functions</td>
+                      <td><a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/issues/36" target="_blank" style="color:var(--accent-secondary);">#36</a></td>
+                      <td><a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/pull/60" target="_blank" style="color:var(--accent-primary-light);">PR #60</a></td>
+                      <td>13/13 node:test</td>
+                      <td>Submitted</td>
+                    </tr>
+                    <tr>
+                      <td>Task 7</td>
+                      <td><code>R54-T037</code></td>
+                      <td>Day 06: Loops</td>
+                      <td><a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/issues/37" target="_blank" style="color:var(--accent-secondary);">#37</a></td>
+                      <td><a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/pull/59" target="_blank" style="color:var(--accent-primary-light);">PR #59</a></td>
+                      <td>5/5 node:test</td>
+                      <td>Submitted</td>
+                    </tr>
+                    <tr>
+                      <td>Task 8</td>
+                      <td><code>R54-T038</code></td>
+                      <td>Day 04: Conditionals</td>
+                      <td><a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/issues/38" target="_blank" style="color:var(--accent-secondary);">#38</a></td>
+                      <td><a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/pull/58" target="_blank" style="color:var(--accent-primary-light);">PR #58</a></td>
+                      <td>15/15 node:test</td>
+                      <td>Submitted</td>
+                    </tr>
+                    <tr>
+                      <td>Task 9</td>
+                      <td><code>R54-T039</code></td>
+                      <td>Day 30: Capstone</td>
+                      <td><a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/issues/39" target="_blank" style="color:var(--accent-secondary);">#39</a></td>
+                      <td><a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/pull/67" target="_blank" style="color:var(--accent-primary-light);">PR #67</a></td>
+                      <td>4/4 Playwright</td>
+                      <td>Submitted</td>
+                    </tr>
+                    <tr>
+                      <td>Task 10</td>
+                      <td><code>R54-T040</code></td>
+                      <td>Day 13: Console Methods</td>
+                      <td><a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/issues/40" target="_blank" style="color:var(--accent-secondary);">#40</a></td>
+                      <td><a href="https://github.com/S-AI-Projects/30-Days-Of-JavaScript/pull/62" target="_blank" style="color:var(--accent-primary-light);">PR #62</a></td>
+                      <td>5/5 node:test</td>
+                      <td>Submitted</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </details>
+
+            <!-- SECTION 3 -->
+            <details class="rubric-item">
+              <summary class="rubric-summary">Section 3: Problem Analysis & Impact ("What Was Wrong & Why It Mattered")</summary>
+              <div class="rubric-body">
+                <p>Every assigned task addressed critical architectural weaknesses in the baseline educational repository:</p>
+                <ul>
+                  <li><strong>DOM State & Performance:</strong> Rebuilding DOM nodes with <code>innerHTML = ''</code> in Day 28 destroyed browser accessibility focus trees and incurred layout reflow overhead. Replaced with in-place reconciliation.</li>
+                  <li><strong>Encapsulation & Concurrency:</strong> Global scope state leakage in Day 19 caused counters to cross-contaminate. Enforced strict lexical closure boundaries and input type validation.</li>
+                  <li><strong>Lexicographical Sort Hazards:</strong> Default JavaScript sort ordered numeric scores lexicographically ("10" before "2") in Day 29. Solved via composite numeric comparator validated against a reference oracle.</li>
+                  <li><strong>Transactional Integrity:</strong> Mid-batch exceptions in Day 14 left records corrupted. Implemented atomic transaction rollback with state restoration.</li>
+                  <li><strong>Memory Leakage:</strong> Anonymous event listeners in Day 23 created zombie callbacks after DOM removal. Resolved via explicit lifecycle registration and unbinding.</li>
+                </ul>
+              </div>
+            </details>
+
+            <!-- SECTION 4 -->
+            <details class="rubric-item">
+              <summary class="rubric-summary">Section 4: Testing, Verification & Quality Assurance Suite</summary>
+              <div class="rubric-body">
+                <p>Every single PR was verified locally prior to submission using two rigorous testing engines:</p>
+                <ul>
+                  <li><strong>End-to-End Browser Testing (Playwright):</strong> Tasks 1, 2, 3, 5, and 9 were verified in headful/headless Chromium instances to simulate real user interactions, verify focus retention, confirm DOM node identity, and assert zero console error emissions.</li>
+                  <li><strong>Unit & Invariant Testing (Node.js Test Runner):</strong> Tasks 4, 6, 7, 8, and 10 were verified using <code>node:test</code> and <code>node:assert/strict</code>, asserting boundary conditions, input validation, falsy preservation, and rollback integrity.</li>
+                  <li><strong>Total Test Assertions:</strong> Over 60 individual automated assertions passing with 100% success rate across all modules.</li>
+                </ul>
+              </div>
+            </details>
+
+            <!-- SECTION 5 -->
+            <details class="rubric-item">
+              <summary class="rubric-summary">Section 5: Engineering Challenges & Architectural Insights</summary>
+              <div class="rubric-body">
+                <p>Key technical hurdles resolved during contribution:</p>
+                <ul>
+                  <li><strong>Cross-Repository PR Permissions:</strong> Pushing directly to upstream organization branches resulted in 403 Forbidden. Successfully adapted the workflow by maintaining a synchronized personal fork (<code>anushkkaa8/30-Days-Of-JavaScript</code>), pushing task branches, and issuing cross-repository PRs to <code>S-AI-Projects/30-Days-Of-JavaScript:master</code>.</li>
+                  <li><strong>ESM & Playwright Resolution:</strong> Resolved ES module import resolution for globally installed Playwright packages in Node.js v26 using fallback dynamic loaders.</li>
+                  <li><strong>Preserving Falsy Arguments:</strong> Differentiated legitimate falsy inputs (<code>0</code>, <code>false</code>, <code>""</code>) from <code>undefined</code> default trigger conditions in functional utilities.</li>
+                </ul>
+              </div>
+            </details>
+
+            <!-- SECTION 6 -->
+            <details class="rubric-item">
+              <summary class="rubric-summary">Section 6: Open-Source Contribution Ethics & Reflection</summary>
+              <div class="rubric-body">
+                <p>Contributing 10 distinct pull requests to an open-source educational repository taught me essential software engineering tenets:</p>
+                <ul>
+                  <li><strong>Non-Destructive Enhancements:</strong> Maintaining backward compatibility with existing lesson structures while enforcing production-grade resilience.</li>
+                  <li><strong>Standardized Documentation:</strong> Ensuring every Pull Request adhered strictly to the mandatory Section 4 template with explicit problem analysis, changes, testing instructions, and checklists.</li>
+                  <li><strong>Empathy for the Learner:</strong> Writing clean, self-documenting code with clear error messages so students following the curriculum learn defensive programming from day one.</li>
+                </ul>
+              </div>
+            </details>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =======================================================================
          9. CURRENT STATUS WIDGET (ANUSHKA.OS PANEL)
          ======================================================================= -->
     <section class="status-panel-section">
@@ -795,19 +1526,19 @@
 
           <!-- Contact Buttons & Links (Easily customizable by Anushka) -->
           <div class="contact-links">
-            <!-- Edit your email address below -->
-            <a href="mailto:anushka@example.com?subject=Hello%20Anushka!%20%F0%9F%91%8B" class="btn btn-primary" id="sayHelloBtn">
+            <!-- Contact Email -->
+            <a href="mailto:awwnushkaa@gmail.com?subject=Hello%20Anushka!%20%F0%9F%91%8B" class="btn btn-primary" id="sayHelloBtn">
               <span>[ SAY HELLO ]</span>
             </a>
 
             <!-- Quick copy email button -->
-            <button class="btn btn-outline" id="copyEmailBtn" data-email="anushka@example.com" title="Copy email address to clipboard">
-              <span>Copy Email</span>
+            <button class="btn btn-outline" id="copyEmailBtn" data-email="awwnushkaa@gmail.com" title="Copy email address to clipboard">
+              <span>awwnushkaa@gmail.com</span>
             </button>
 
-            <!-- Edit your GitHub link below -->
-            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="contact-link-pill">
-              <span>GitHub</span>
+            <!-- GitHub Profile -->
+            <a href="https://github.com/anushkkaa8" target="_blank" rel="noopener noreferrer" class="contact-link-pill">
+              <span>GitHub (@anushkkaa8)</span>
               <span>&nearr;</span>
             </a>
 
