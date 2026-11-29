@@ -2624,7 +2624,7 @@ body.reduced-motion .reveal {
   display: grid;
   grid-template-columns: 1fr 1fr 1.15fr;
   gap: 1.5rem;
-  align-items: flex-start;
+  align-items: stretch;
   margin-top: 2rem;
   margin-bottom: 3.5rem;
 }
@@ -2651,12 +2651,14 @@ body.reduced-motion .reveal {
   gap: 1.25rem;
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
+  height: 100%;
 }
 
 .showcase-col-header {
   display: flex;
   flex-direction: column;
   gap: 0.35rem;
+  min-height: 85px;
 }
 
 .showcase-col-title {
@@ -2689,14 +2691,17 @@ body.reduced-motion .reveal {
   font-size: 0.7rem;
 }
 
-/* Scrollable container for the 10 PR mini cards */
+/* Equal height scrollable container for all 3 showcase columns */
 .showcase-scroll-list {
   display: flex;
   flex-direction: column;
   gap: 0.85rem;
-  max-height: 720px;
+  height: 650px;
+  max-height: 650px;
   overflow-y: auto;
-  padding-right: 0.35rem;
+  padding-right: 0.45rem;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(167, 139, 250, 0.3) rgba(255, 255, 255, 0.02);
 }
 
 .showcase-scroll-list::-webkit-scrollbar {
@@ -2917,7 +2922,7 @@ body.reduced-motion .reveal {
   display: flex;
   flex-direction: column;
   gap: 0.6rem;
-  margin-bottom: 0.85rem;
+  margin-bottom: 0;
   transition: all var(--transition-fast);
 }
 
@@ -3283,6 +3288,7 @@ body.reduced-motion .reveal {
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
   display: flex;
   flex-direction: column;
+  font-family: var(--font-mono);
 }
 
 .about-box-header {
@@ -3336,10 +3342,12 @@ body.reduced-motion .reveal {
 }
 
 .about-box-body p {
-  font-size: 0.86rem;
+  font-family: var(--font-mono);
+  font-size: 0.81rem;
   color: var(--text-muted);
-  line-height: 1.62;
+  line-height: 1.68;
   margin: 0;
+  letter-spacing: -0.015em;
 }
 
 .about-box-body p:first-child {
