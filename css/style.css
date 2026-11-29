@@ -2999,3 +2999,259 @@ body.reduced-motion .reveal {
 .node-name-link:hover {
   color: var(--accent-secondary);
 }
+
+
+/* ==========================================================================
+   ENHANCEMENTS V3: STUDENT PASS QUOTE, PHILOSOPHY TAB, MACOS MINI SCREEN
+   ========================================================================== */
+
+/* 1. Student Pass Quote Widget */
+.pass-quote-widget {
+  background: rgba(167, 139, 250, 0.08);
+  border: 1px solid rgba(167, 139, 250, 0.2);
+  border-radius: var(--radius-sm);
+  padding: 0.75rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.pass-quote-icon {
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.pass-quote-text {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  color: var(--text-main);
+  line-height: 1.45;
+  font-style: italic;
+  margin: 0;
+}
+
+/* 2. Modern About Grid & Philosophy Tab */
+.about-grid-modern {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+@media (max-width: 900px) {
+  .about-grid-modern {
+    grid-template-columns: 1fr;
+  }
+}
+
+.about-philosophy-tab {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--accent-primary);
+  border-radius: var(--radius-sm);
+  padding: 1.25rem 1.4rem;
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+
+.philosophy-tab-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.philosophy-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent-emerald);
+  box-shadow: 0 0 8px var(--accent-emerald);
+}
+
+.philosophy-tab-title {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--accent-primary-light);
+}
+
+.philosophy-tab-text {
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  font-style: italic;
+  margin: 0;
+}
+
+/* 3. Interactive macOS Window */
+.about-macos-col {
+  width: 100%;
+}
+
+.macos-window {
+  background: #0f0f18;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 30px rgba(167, 139, 250, 0.12);
+  display: flex;
+  flex-direction: column;
+}
+
+.macos-titlebar {
+  background: #181824;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 0.55rem 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.macos-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.macos-dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.macos-close { background: #ff5f56; }
+.macos-min { background: #ffbd2e; }
+.macos-max { background: #27c93f; }
+
+.macos-tabs {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.macos-tab {
+  background: transparent;
+  border: none;
+  color: var(--text-dim);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 5px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  transition: all var(--transition-fast);
+}
+
+.macos-tab:hover {
+  color: var(--text-main);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.macos-tab.active {
+  background: #252538;
+  color: var(--text-main);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.macos-window-badge {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--text-dim);
+  padding: 0.1rem 0.4rem;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.macos-screen-body {
+  padding: 1.25rem 1.4rem;
+  min-height: 220px;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+.macos-tab-pane {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.code-line {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.code-comment { color: #64748b; font-style: italic; }
+.code-keyword { color: #f43f5e; font-weight: 600; }
+.code-func { color: #67e8f9; }
+.code-prompt { color: #34d399; font-weight: 700; margin-right: 0.4rem; }
+.code-string { color: #a78bfa; }
+.code-success { color: #34d399; font-weight: 700; margin-right: 0.4rem; }
+
+.code-output-pill {
+  margin-top: 0.85rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 4px;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.72rem;
+  color: #cbd5e1;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  width: fit-content;
+}
+
+.pill-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #38bdf8;
+}
+
+.pill-dot.emerald {
+  background: var(--accent-emerald);
+}
+
+.macos-statusbar {
+  background: #14141f;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 0.35rem 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--text-dim);
+}
+
+/* 4. Tiny Animations for Project Headers */
+@keyframes pulseGlow {
+  0%, 100% { transform: scale(1); filter: drop-shadow(0 0 2px #38bdf8); }
+  50% { transform: scale(1.15); filter: drop-shadow(0 0 8px #38bdf8); }
+}
+
+@keyframes radarSpin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.pulse-glow {
+  display: inline-block;
+  animation: pulseGlow 2.5s infinite ease-in-out;
+}
+
+.radar-spin {
+  display: inline-block;
+  animation: radarSpin 8s infinite linear;
+}

@@ -634,5 +634,31 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     });
   }
-});
 
+  /* ==========================================================================
+     11. MACOS MINI-SCREEN INTERACTIVE TABS (ABOUT SECTION)
+     ========================================================================== */
+  const macosTabs = document.querySelectorAll('.macos-tab');
+  macosTabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      const targetTab = tab.getAttribute('data-tab');
+      // Update tab active state
+      macosTabs.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+
+      // Update panes
+      const allPanes = document.querySelectorAll('.macos-tab-pane');
+      allPanes.forEach(pane => {
+        pane.classList.remove('active');
+        pane.style.display = 'none';
+      });
+
+      const activePane = document.getElementById(`pane-${targetTab}`);
+      if (activePane) {
+        activePane.classList.add('active');
+        activePane.style.display = 'flex';
+      }
+    });
+  });
+
+});

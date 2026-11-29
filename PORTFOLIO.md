@@ -4,7 +4,7 @@
 **Enrollment Number (URN):** `E26B07F0688`  
 **Institution:** Newton School of Technology (NST), Pune  
 **Degree Program:** Bachelor of Technology (B.Tech) in Computer Science & Engineering (AI & ML)  
-**Academic Batch:** 2024–2028 (First Year)  
+**Academic Batch:** 2026–2030 (First Year, Expected Graduation: May 2030)  
 **Lab Batch / Lab Group:** Turing / Enigma  
 **GitHub Account:** [`anushkkaa8`](https://github.com/anushkkaa8)  
 **GitHub Organization:** [`S-AI-Projects`](https://github.com/S-AI-Projects)  
@@ -29,7 +29,11 @@
 
 ## Section 1: About Me
 
-I am a first-year undergraduate student pursuing my Bachelor of Technology (B.Tech) in Computer Science and Engineering with a specialization in Artificial Intelligence and Machine Learning (CSE-AIML) at Newton School of Technology, Pune (Batch 2024–2028). My core technical focus centers on fundamental algorithms, data structures (arrays, recursion, dynamic lists), defensive JavaScript development, and AI/ML model integration. I am actively preparing for software engineering internships and open-source fellowships, combining competitive programming discipline with production-grade software craftsmanship to build reliable, high-impact systems.
+I am a first-year undergraduate student pursuing my Bachelor of Technology (B.Tech) in Computer Science and Engineering with a specialization in Artificial Intelligence and Machine Learning (CSE-AIML) at Newton School of Technology, Pune (Batch 2026–2030). My core technical focus centers on fundamental algorithms, data structures (arrays, recursion, dynamic lists), defensive JavaScript development, and AI/ML model integration.
+
+*"I'm still learning the basics, making mistakes, debugging things that probably shouldn't be broken, and discovering how much there is to learn. I don't have everything figured out yet, and that's kind of the point. I want to experiment, build things, improve my skills, and see where this journey takes me."*
+
+I am actively preparing for software engineering internships and open-source fellowships, combining competitive programming discipline with production-grade software craftsmanship to build reliable, high-impact systems.
 
 ---
 
@@ -38,7 +42,7 @@ I am a first-year undergraduate student pursuing my Bachelor of Technology (B.Te
 All technical skills listed below are substantiated through direct hyperlinks to applied open-source pull requests, test suites, or repository codebases.
 
 ### 2.1 Programming Languages
-- **Python:** Core syntax, procedural scripting, functions, and API controllers. Substantiated in [Campus Buddy Repository](https://github.com/anushkkaa8/Campus-Buddy).
+- **Python:** Core syntax, procedural scripting, functions, algorithmic trajectory planning, and API controllers. Substantiated in [Portfolio Repository](https://github.com/anushkkaa8/myPortfolio).
 - **JavaScript (ES6+):** Lexical scoping, closures, default parameters, arity guards, and prototype methods. Substantiated in [PR #63](https://github.com/S-AI-Projects/30-Days-Of-JavaScript/pull/63) and [PR #60](https://github.com/S-AI-Projects/30-Days-Of-JavaScript/pull/60).
 
 ### 2.2 Data Structures & Algorithms
@@ -144,12 +148,12 @@ All 10 tasks were developed on dedicated branches, verified through automated te
 - **Individual Contribution:** Designed the RAG pipeline inspection orchestrator, authored the backend FastAPI routes, implemented token and latency logging across inference nodes, and built the interactive web visualization frontend.
 - **Repository Link:** [`https://github.com/anushkkaa8`](https://github.com/anushkkaa8)
 
-### Project 2: Campus Buddy — Centralized Academic & Campus Resource Hub
-- **Problem Statement:** College students frequently navigate fragmented channels (group chats, disparate departmental portals, email threads) for course schedules, assignment deadlines, attendance tracking, and peer study materials, leading to missed deadlines and poor academic coordination.
-- **Solution Architecture:** Architected a modular full-stack student portal featuring centralized schedule tracking, task management with local caching for offline reliability, attendance calculators with threshold alerts, and peer-to-peer resource repository with role-based validation.
-- **Tech Stack:** JavaScript (ES6+), React.js, Node.js, Express, RESTful APIs, Tailwind CSS, Git.
-- **Individual Contribution:** Developed the responsive frontend dashboard components, implemented offline client-side timetable caching, authored attendance projection algorithms, and structured API endpoints for student resource sharing.
-- **Repository Link:** [`https://github.com/anushkkaa8/Campus-Buddy`](https://github.com/anushkkaa8/Campus-Buddy)
+### Project 2: Adaptive Path Planner (Autonomous Collision Avoidance)
+- **Problem Statement:** Autonomous navigation units operating in dynamic environments face unpredictable moving obstacles and complex spatial constraints, making traditional static path-finding algorithms insufficient or computationally prohibitive in real time.
+- **Solution Architecture:** Engineered an adaptive path planning engine incorporating modified heuristic search (A* / D* Lite) and real-time collision envelope prediction. The system dynamically generates obstacle-free trajectories, calculates safe spatial buffers, and guarantees convergence within strict latency bounds.
+- **Tech Stack:** Python 3, NumPy, Matplotlib, Graph Algorithms, Kinematic Motion Constraints, Git.
+- **Individual Contribution:** Built the core trajectory optimization model, formulated the dynamic obstacle heuristic penalty functions, and integrated automated test verification for recursive path convergence.
+- **Repository Link:** [`https://github.com/anushkkaa8`](https://github.com/anushkkaa8)
 
 ### Project 3: ANUSHKA.OS — Interactive Developer Operating System Portfolio
 - **Problem Statement:** Traditional developer portfolios are static and passive, failing to demonstrate real-time DOM reconciliation, event handling, or interactive graphics engineering.
@@ -165,26 +169,23 @@ All 10 tasks were developed on dedicated branches, verified through automated te
 ### 5.1 Academic Background
 - **Undergraduate Degree:** Bachelor of Technology (B.Tech) in Computer Science & Engineering (Artificial Intelligence and Machine Learning)
 - **Institution:** Newton School of Technology (NST), Pune
-- **Academic Standing:** First Year (Batch 2024–2028)
-- **Expected Graduation Date:** May 2028
+- **Academic Standing:** First Year (Batch 2026–2030)
+- **Expected Graduation Date:** May 2030
 - **Relevant Coursework:** Programming Fundamentals in Python, Object-Oriented Design, Data Structures & Algorithms (Arrays, Lists, Recursion), Web Technologies (HTML5, CSS3, JavaScript ES6+), Discrete Mathematics.
-- **Higher Secondary Education:** Class XII (Science Stream), Shree P.V. Modi School, Gujarat (Completed).
 
 ### 5.2 Verified Accomplishments & Competitions
-1. **Smart India Hackathon (SIH) (September–November 2024 / 2026):**
-   - *Achievement:* Selected participant in the premier nationwide innovation hackathon solving real-world technological challenges.
-   - *Focus:* Developed software solutions addressing community and educational problem statements under strict deadline constraints.
+1. **Smart India Hackathon (SIH) (September–November 2026):**
+   - *Problem Statement:* **"Adaptive Path Planning and Collision Avoidance"**
+   - *Achievement:* Selected participant in the premier nationwide innovation hackathon.
+   - *Technical Focus:* Engineered real-time algorithmic trajectory optimization and dynamic obstacle avoidance models for autonomous navigation systems.
    - *Verification:* [Smart India Hackathon Official Portal](https://www.sih.gov.in/) & Institutional Records, NST Pune.
-2. **International Collegiate Programming Contest (ICPC) (October–November 2024 / 2026):**
+2. **International Collegiate Programming Contest (ICPC) (October–November 2026):**
    - *Achievement:* Competitor in ICPC preliminary collegiate rounds.
-   - *Focus:* Solved advanced algorithmic problem sets under rigorous time and memory limits, focusing on recursion, arrays, graph algorithms, and asymptotic efficiency.
+   - *Technical Focus:* Solved advanced algorithmic problem sets under rigorous time and memory limits, focusing on recursion, arrays, graph algorithms, and asymptotic efficiency.
    - *Verification:* [ICPC Contest Records](https://icpc.global/) & Competitive Programming Profile.
 3. **S&AI Open-Source Project Contributor Certification (November 2026):**
    - *Achievement:* Authored 10 production-grade pull requests with 100% automated test coverage in `S-AI-Projects/30-Days-Of-JavaScript`.
    - *Verification:* [S-AI-Projects Organization PR Submissions](https://github.com/S-AI-Projects/30-Days-Of-JavaScript/pulls?q=is%3Apr+author%3Aanushkkaa8).
-4. **Hacktoberfest Open-Source Initiative (October 2024 / 2026):**
-   - *Achievement:* Completed global open-source contribution milestone authoring verified pull requests to public repositories.
-   - *Verification:* [GitHub Contribution Profile](https://github.com/anushkkaa8).
 
 ---
 
