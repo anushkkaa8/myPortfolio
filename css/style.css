@@ -43,6 +43,7 @@
   --font-heading: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
+  --font-serif: 'Merriweather', 'Bitter', Georgia, serif;
 
   /* Shadows & Glows */
   --glow-purple-sm: 0 0 15px rgba(167, 139, 250, 0.25);
@@ -3278,23 +3279,27 @@ body.reduced-motion .reveal {
 }
 
 
-/* Single Clean Box for Who Am I Section */
+/* Single Clean Box for Who Am I Section (styled with reference to image) */
 .about-single-box {
-  background: rgba(18, 18, 28, 0.85);
-  border: 1px solid var(--border-subtle);
-  border-left: 3px solid var(--accent-primary);
+  background: rgba(14, 16, 26, 0.88);
+  border: 1.5px solid rgba(125, 211, 252, 0.45);
   border-radius: 10px;
   overflow: hidden;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4), 0 0 25px rgba(103, 232, 249, 0.08);
   display: flex;
   flex-direction: column;
-  font-family: var(--font-mono);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.about-single-box:hover {
+  border-color: rgba(125, 211, 252, 0.75);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45), 0 0 30px rgba(103, 232, 249, 0.15);
 }
 
 .about-box-header {
-  background: rgba(24, 24, 36, 0.75);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-  padding: 0.65rem 1.1rem;
+  background: rgba(20, 24, 38, 0.85);
+  border-bottom: 1px solid rgba(125, 211, 252, 0.18);
+  padding: 0.65rem 1.15rem;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -3311,8 +3316,8 @@ body.reduced-motion .reveal {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: var(--accent-emerald);
-  box-shadow: 0 0 8px var(--accent-emerald);
+  background: var(--accent-secondary);
+  box-shadow: 0 0 8px var(--accent-secondary);
 }
 
 .about-box-title {
@@ -3320,7 +3325,7 @@ body.reduced-motion .reveal {
   font-size: 0.72rem;
   font-weight: 700;
   letter-spacing: 0.08em;
-  color: var(--accent-primary-light);
+  color: var(--accent-secondary);
 }
 
 .about-box-badge {
@@ -3335,21 +3340,21 @@ body.reduced-motion .reveal {
 }
 
 .about-box-body {
-  padding: 1.25rem 1.35rem;
+  padding: 1.35rem 1.5rem;
   display: flex;
   flex-direction: column;
-  gap: 0.85rem;
+  gap: 1rem;
 }
 
 .about-box-body p {
-  font-family: var(--font-mono);
-  font-size: 0.81rem;
-  color: var(--text-muted);
-  line-height: 1.68;
+  font-family: var(--font-serif);
+  font-size: 0.93rem;
+  color: #e2e8f0;
+  line-height: 1.74;
   margin: 0;
-  letter-spacing: -0.015em;
+  letter-spacing: 0.01em;
 }
 
 .about-box-body p:first-child {
-  color: #e2e8f0;
+  color: #ffffff;
 }
