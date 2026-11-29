@@ -29,9 +29,11 @@
 
 ## Section 1: About Me
 
-I am a first-year undergraduate student pursuing my Bachelor of Technology (B.Tech) in Computer Science and Engineering with a specialization in Artificial Intelligence and Machine Learning (CSE-AIML) at Newton School of Technology, Pune (Batch 2026–2030). My core technical focus centers on fundamental algorithms, data structures (arrays, recursion, dynamic lists), defensive JavaScript development, and AI/ML model integration.
+I'm a first-year undergraduate pursuing a B.Tech in Computer Science and Engineering with a specialization in Artificial Intelligence and Machine Learning (CSE-AIML) at Newton School of Technology, Pune (Batch 2026–2030). I'm drawn to understanding how things work, whether it's breaking down a programming problem, exploring how AI models function, or figuring out how software interacts with the real world. I enjoy experimenting with new technologies, exploring ideas beyond the classroom, and building small projects that challenge me to think differently. My current focus is on strengthening my foundations in programming, algorithms, data structures, JavaScript, and machine learning.
 
-*"I'm still learning the basics, making mistakes, debugging things that probably shouldn't be broken, and discovering how much there is to learn. I don't have everything figured out yet, and that's kind of the point. I want to experiment, build things, improve my skills, and see where this journey takes me."*
+*"I'm still learning the basics, making mistakes, debugging things that probably shouldn't be broken, and discovering how much there is to learn.*
+
+*I don't have everything figured out yet, and that's kind of the point. I want to experiment, build things, improve my skills, and see where this journey takes me."*
 
 I am actively preparing for software engineering internships and open-source fellowships, combining competitive programming discipline with production-grade software craftsmanship to build reliable, high-impact systems.
 

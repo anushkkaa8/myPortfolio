@@ -3271,3 +3271,77 @@ body.reduced-motion .reveal {
   display: inline-block;
   animation: radarSpin 8s infinite linear;
 }
+
+
+/* Single Clean Box for Who Am I Section */
+.about-single-box {
+  background: rgba(18, 18, 28, 0.85);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--accent-primary);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  display: flex;
+  flex-direction: column;
+}
+
+.about-box-header {
+  background: rgba(24, 24, 36, 0.75);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 0.65rem 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.about-box-tag {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.about-box-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent-emerald);
+  box-shadow: 0 0 8px var(--accent-emerald);
+}
+
+.about-box-title {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--accent-primary-light);
+}
+
+.about-box-badge {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  color: var(--text-dim);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  letter-spacing: 0.05em;
+}
+
+.about-box-body {
+  padding: 1.25rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.about-box-body p {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  line-height: 1.62;
+  margin: 0;
+}
+
+.about-box-body p:first-child {
+  color: #e2e8f0;
+}
