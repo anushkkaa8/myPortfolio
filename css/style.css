@@ -1558,6 +1558,22 @@ img, svg {
   font-size: 1.35rem;
 }
 
+.explore-svg-icon {
+  width: 22px;
+  height: 22px;
+  stroke: var(--accent-secondary);
+  color: var(--accent-secondary);
+  display: block;
+  transition: all var(--transition-fast, 0.2s ease);
+}
+
+.explore-card:hover .explore-svg-icon {
+  stroke: var(--accent-primary-light);
+  color: var(--accent-primary-light);
+  transform: scale(1.1);
+}
+
+
 .explore-badges-stack {
   display: flex;
   flex-direction: column;
