@@ -255,16 +255,16 @@
               <div class="macos-screen-body">
                 <!-- Tab 1: Python Algorithm -->
                 <div class="macos-tab-pane active" id="pane-python">
-                  <div class="code-line"><span class="code-comment"># SIH: Adaptive Path Planning & Collision Avoidance</span></div>
-                  <div class="code-line"><span class="code-keyword">def</span> <span class="code-func">plan_adaptive_trajectory</span>(grid, start, goal):</div>
-                  <div class="code-line">&nbsp;&nbsp;<span class="code-keyword">if</span> start == goal: <span class="code-keyword">return</span> [goal]</div>
-                  <div class="code-line">&nbsp;&nbsp;safe_cells = get_collision_free_neighbors(grid, start)</div>
-                  <div class="code-line">&nbsp;&nbsp;<span class="code-keyword">for</span> next_pos <span class="code-keyword">in</span> sorted(safe_cells, key=heuristic_cost):</div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;trajectory = plan_adaptive_trajectory(grid, next_pos, goal)</div>
-                  <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;<span class="code-keyword">if</span> trajectory: <span class="code-keyword">return</span> [start] + trajectory</div>
-                  <div class="code-line">&nbsp;&nbsp;<span class="code-keyword">return</span> <span class="code-keyword">None</span></div>
+                  <div class="code-line"><span class="code-comment"># anushka.py &mdash; CSE (AI &amp; ML) daily loop</span></div>
+                  <div class="code-line"><span class="code-keyword">def</span> <span class="code-func">build_with_ai</span>(coffee_cups, bugs=<span class="code-keyword">True</span>):</div>
+                  <div class="code-line">&nbsp;&nbsp;stack = [<span class="code-string">"PyTorch"</span>, <span class="code-string">"LLMs"</span>, <span class="code-string">"FastAPI"</span>]</div>
+                  <div class="code-line">&nbsp;&nbsp;<span class="code-keyword">while</span> bugs:</div>
+                  <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;print(<span class="code-string">"Debugging at 2 AM... still learning"</span>)</div>
+                  <div class="code-line">&nbsp;&nbsp;&nbsp;&nbsp;bugs = coffee_cups &lt; 2 <span class="code-comment"># refuel &amp; retry</span></div>
+                  <div class="code-line">&nbsp;&nbsp;<span class="code-keyword">return</span> <span class="code-string">f"Shipped with {stack}!"</span></div>
+                  <div class="code-line"><span class="code-func">build_with_ai</span>(coffee_cups=3)</div>
                   <div class="code-output-pill">
-                    <span class="pill-dot"></span> Status: Collision Envelope Cleared &bull; Recursion Depth: Safe
+                    <span class="pill-dot"></span> Output: Shipped with ['PyTorch', 'LLMs', 'FastAPI']! &bull; 0 Bugs Remaining
                   </div>
                 </div>
 
@@ -669,7 +669,7 @@
                 <span class="showcase-tech-pill">LLMs</span>
               </div>
               <div class="showcase-project-links">
-                <a href="https://github.com/anushkkaa8" target="_blank" rel="noopener noreferrer" class="btn-showcase-link">
+                <a href="https://llm-explorer-sable.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-showcase-link">
                   <span>Live Site &nearr;</span>
                 </a>
                 <a href="https://github.com/anushkkaa8" target="_blank" rel="noopener noreferrer" class="btn-showcase-link">
